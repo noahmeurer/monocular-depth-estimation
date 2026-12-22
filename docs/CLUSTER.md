@@ -73,7 +73,7 @@ scancel <job_id>  # cancel a job
 
 ## CUDA and PyTorch Setup
 
-Project environment (uv, x86 `.venv`): **README.md**. GB10 `.venv-gb10`: **GB10 (interactive)** below.
+Project environment (uv, x86 `.venv`): [README.md](../README.md). GB10 `.venv-gb10`: **GB10 (interactive)** below.
 
 ```bash
 module avail              # see available CUDA versions
@@ -159,7 +159,7 @@ Default (no `--gpus` flag) assigns based on availability, priority order: 5060 T
 
 GB10 nodes are **aarch64** with unified CPU/GPU memory (~116 GB usable). A `.venv` built on the login node (x86) will not work there — use `.venv-gb10` and run `uv sync` **only on a GB10 node**.
 
-Prerequisites: clone the repo and copy `.env` as in **README.md** (`CLUSTER_USERNAME`, `HF_TOKEN`, etc.).
+Prerequisites: clone the repo and copy `.env` as in [README.md](../README.md) (`CLUSTER_USERNAME`, `HF_TOKEN`, etc.).
 
 1. Request an interactive session (always use `--login`):
 

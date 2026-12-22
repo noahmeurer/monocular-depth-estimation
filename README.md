@@ -50,4 +50,4 @@ UV_PROJECT_ENVIRONMENT=.venv-gb10 uv sync
 source .venv-gb10/bin/activate
 ```
 
-See the [cluster guide](CLUSTER.md) for node access and job setup.
+See the [cluster guide](docs/CLUSTER.md) for node access and job setup.
